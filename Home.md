@@ -1,4 +1,4 @@
-Cultivation incremental:
+# Cultivation incremental:
 
 2 'modes':   They aren't 'choices' like other incrementals, but both are needed to progress.  The idea is the player will be 'active' when they want to, and leave it idling to gain more power when they aren't around  ---no clicking involved because clicking is cancer
 
